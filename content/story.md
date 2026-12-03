@@ -2,7 +2,7 @@
 
 ## Chapter One: A Very Small Dog Takes Up Residence
 
-Frank was born on the tenth of July in the year two thousand twenty-six, orange of coat and modest of size, weighing scarcely more than a well-fed squirrel. The records of the day list him plainly as a Chihuahua mix, Animal ID 26-1568, which is a great deal of paperwork for three pounds of dog.
+Frank was born on the tenth of July in the year two thousand twenty-six, orange of coat and modest of size, weighing scarcely more than a well-fed squirrel. The records of the day list him plainly as a Chihuahua mix, which is a very official way to describe three pounds of dog.
 
 His mother is a dog named Ducky, who travels with a nomad named Arlo, which means Frank was born to the road before he ever chose it. From Arlo's camp he came into the care of one Steve Gordon and was carried home to a most unusual estate: a van. Not a house with a van, mind you. The van is the house. It travels the high desert of Oregon, and Frank travels with it, a very small dog with a very large territory.
 
@@ -14,7 +14,7 @@ Frank's schooling follows the old wisdom: exercise, then discipline, then affect
 
 His crate is his den. No one sends Frank to it. A treat sails in, tossed and never handed, and Frank follows it of his own free will, because a den you choose is a castle and a den you are put in is a jail. When he protests at bedtime, as young gentlemen do, the household waits for the pause between complaints before offering any comfort. Frank is learning that quiet, not commotion, opens negotiations.
 
-In matters of plumbing he has become something of a prodigy. Whole days now pass without incident, thanks to a strict rhythm of den, adventure, and a prompt trip to the designated grounds, where all praise in the household is exclusively spent. At night he holds his post a full four hours, which for a bladder the size of an apricot is heroic work.
+In matters of plumbing he has become something of a prodigy. In those early weeks, whole days began to pass without incident, thanks to a strict rhythm of den, adventure, and a prompt trip to the designated grounds, where all praise in the household is exclusively spent. At night he holds his post a full four hours, which for a bladder the size of an apricot is heroic work.
 
 ## Chapter Three: The Sour Spray Incident
 
@@ -30,12 +30,28 @@ On a quiet evening in September, the household discovered Frank at large. The cr
 
 An investigation revealed the method: the zipper. Frank, unsupervised for a moment and ambitious for many more, had worked the door open like a small orange locksmith and let himself out into the world, which for him is a van, which meant the escape covered roughly six feet. He seemed enormously pleased anyway.
 
-A carabiner now stands watch over the zipper. Frank has not yet defeated the carabiner. The household remains vigilant.
+A carabiner was put on watch. At the time of writing, the household considered this a victory.
 
-## Chapter Five: What Comes Next
+## Chapter Five: The Co-Pilot's Seat
 
-Frank grows. Three pounds became four and a half, and four and a half will not stay put either. There are boosters to collect through October, a proper introduction to the wider world once his shots are done, and a season ahead with his friend Amy while Steve is away.
+By September, Frank had claimed the plaid bench and the passenger seat. The photographs from Sunriver, the Newberry area, and Redmond suggest he took both posts seriously. A good co-pilot can nap in a van bed, a blue basket, or directly on a sweater, and Frank was prepared to demonstrate all three.
 
-Somewhere down the road there is a bigger dog in him. The paperwork will still say Chihuahua mix, but the van knows the truth: this is Frank's territory, all of it, from the driver's seat to the horizon.
+A few weeks later, the October album caught him wide awake by the window. His paws were still small, but by November he weighed ten pounds at his checkup. The treat bag remained the most reliable way to pronounce any of his names.
+
+<figure class="sb-photo"><img src="photos/2026-09-21-redmond-road-nap.jpg" alt="Frank resting his nose on an orange knit blanket in the front seat" width="1128" height="1360" loading="lazy" decoding="async"><figcaption>Redmond, Oregon · September 2026</figcaption></figure>
+
+## Chapter Six: Snow Before Sand
+
+In Truckee, Frank spent one November morning curled up by the stove. By midday there was snow nearly up to his belly. He sat in it long enough to have his portrait taken, which is high praise for the snow and something of a miracle for the photographer.
+
+<figure class="sb-photo"><img src="photos/2026-11-19-truckee-snow.jpg" alt="Frank sitting in deep snow beside a low evergreen branch" width="1164" height="1504" loading="lazy" decoding="async"><figcaption>Truckee, California · November 2026</figcaption></figure>
+
+## Chapter Seven: Golden Hour
+
+In Apple Valley, Frank took a road nap with a plush hot dog. The next day in Joshua Tree, he looked out from the van as the late light turned his coat the color of a campfire. It was the same job he had in Oregon, just a different view out the window.
+
+The van is still the house. Frank is still the dog. The territory, as far as he is concerned, keeps getting bigger.
+
+<figure class="sb-photo"><img src="photos/2026-11-24-joshua-tree-gold.jpg" alt="Close-up of Frank in warm evening light with the desert visible through the window" width="1116" height="1328" loading="lazy" decoding="async"><figcaption>Joshua Tree, California · November 2026</figcaption></figure>
 
 *To be continued, as he is.*

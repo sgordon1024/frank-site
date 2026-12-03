@@ -1,5 +1,5 @@
 {
-  "generated": "2026-09-21T20:29:57.215Z",
+  "generated": "2026-12-03T20:14:55Z",
   "photos": [
     {
       "id": "2026-08-28-img-4534",
@@ -306,6 +306,221 @@
       "lat": 45.82,
       "lon": -123.5,
       "place": "near Elsie"
+    },
+    {
+      "id": "2026-09-18-plaid-throne",
+      "date": "2026-09-18",
+      "dateSource": "exif",
+      "src": "photos/2026-09-18-plaid-throne.jpg",
+      "avif": "photos/2026-09-18-plaid-throne.avif",
+      "thumb": "photos/2026-09-18-plaid-throne.thumb.jpg",
+      "thumbAvif": "photos/2026-09-18-plaid-throne.thumb.avif",
+      "width": 960,
+      "height": 1280,
+      "caption": "Frank sits upright on a green plaid bench, white paws together.",
+      "tags": [
+        "monthly"
+      ],
+      "place": "Central Oregon"
+    },
+    {
+      "id": "2026-09-20-laundry-supervisor",
+      "date": "2026-09-20",
+      "dateSource": "exif",
+      "src": "photos/2026-09-20-laundry-supervisor.jpg",
+      "avif": "photos/2026-09-20-laundry-supervisor.avif",
+      "thumb": "photos/2026-09-20-laundry-supervisor.thumb.jpg",
+      "thumbAvif": "photos/2026-09-20-laundry-supervisor.thumb.avif",
+      "width": 972,
+      "height": 1296,
+      "caption": "Frank naps on a black jacket while the washing gets done.",
+      "tags": [],
+      "place": "Central Oregon"
+    },
+    {
+      "id": "2026-09-20-sunriver-siesta",
+      "date": "2026-09-20",
+      "dateSource": "exif",
+      "src": "photos/2026-09-20-sunriver-siesta.jpg",
+      "avif": "photos/2026-09-20-sunriver-siesta.avif",
+      "thumb": "photos/2026-09-20-sunriver-siesta.thumb.jpg",
+      "thumbAvif": "photos/2026-09-20-sunriver-siesta.thumb.avif",
+      "width": 1024,
+      "height": 900,
+      "caption": "Frank disappears into a bundle of blankets on the van bed.",
+      "tags": [],
+      "place": "Sunriver, Oregon"
+    },
+    {
+      "id": "2026-09-20-newberry-copilot",
+      "date": "2026-09-20",
+      "dateSource": "exif",
+      "src": "photos/2026-09-20-newberry-copilot.jpg",
+      "avif": "photos/2026-09-20-newberry-copilot.avif",
+      "thumb": "photos/2026-09-20-newberry-copilot.thumb.jpg",
+      "thumbAvif": "photos/2026-09-20-newberry-copilot.thumb.avif",
+      "width": 1128,
+      "height": 1312,
+      "caption": "Frank sprawls belly-up in a blue bed in the passenger seat.",
+      "tags": [],
+      "place": "Newberry area, Oregon"
+    },
+    {
+      "id": "2026-09-21-redmond-road-nap",
+      "date": "2026-09-21",
+      "dateSource": "exif",
+      "src": "photos/2026-09-21-redmond-road-nap.jpg",
+      "avif": "photos/2026-09-21-redmond-road-nap.avif",
+      "thumb": "photos/2026-09-21-redmond-road-nap.thumb.jpg",
+      "thumbAvif": "photos/2026-09-21-redmond-road-nap.thumb.avif",
+      "width": 1128,
+      "height": 1360,
+      "caption": "One eye open from a nest of orange knit and blue blankets.",
+      "tags": [],
+      "place": "Redmond, Oregon"
+    },
+    {
+      "id": "2026-09-21-puppy-water-glass",
+      "date": "2026-09-21",
+      "dateSource": "exif",
+      "src": "photos/2026-09-21-puppy-water-glass.jpg",
+      "avif": "photos/2026-09-21-puppy-water-glass.avif",
+      "thumb": "photos/2026-09-21-puppy-water-glass.thumb.jpg",
+      "thumbAvif": "photos/2026-09-21-puppy-water-glass.thumb.avif",
+      "width": 989,
+      "height": 1328,
+      "caption": "Frank peeks over the rim of a water glass in his little green hoodie.",
+      "tags": []
+    },
+    {
+      "id": "2026-09-22-toy-inventory",
+      "date": "2026-09-22",
+      "dateSource": "exif",
+      "src": "photos/2026-09-22-toy-inventory.jpg",
+      "avif": "photos/2026-09-22-toy-inventory.avif",
+      "thumb": "photos/2026-09-22-toy-inventory.thumb.jpg",
+      "thumbAvif": "photos/2026-09-22-toy-inventory.thumb.avif",
+      "width": 1520,
+      "height": 972,
+      "caption": "Frank sleeps under a chair with a plush friend and a toy ear of corn.",
+      "tags": [],
+      "place": "Oak Grove, Oregon"
+    },
+    {
+      "id": "2026-10-05-october-blanket",
+      "date": "2026-10-05",
+      "dateSource": "exif",
+      "src": "photos/2026-10-05-october-blanket.jpg",
+      "avif": "photos/2026-10-05-october-blanket.avif",
+      "thumb": "photos/2026-10-05-october-blanket.thumb.jpg",
+      "thumbAvif": "photos/2026-10-05-october-blanket.thumb.avif",
+      "width": 1080,
+      "height": 1536,
+      "caption": "Frank tucks his nose into a thick blanket, one white paw in front.",
+      "tags": [
+        "monthly"
+      ],
+      "place": "Central Oregon"
+    },
+    {
+      "id": "2026-10-06-october-window",
+      "date": "2026-10-06",
+      "dateSource": "exif",
+      "src": "photos/2026-10-06-october-window.jpg",
+      "avif": "photos/2026-10-06-october-window.avif",
+      "thumb": "photos/2026-10-06-october-window.thumb.jpg",
+      "thumbAvif": "photos/2026-10-06-october-window.thumb.avif",
+      "width": 1456,
+      "height": 1068,
+      "caption": "Frank watches the sun come through the trees from the van window.",
+      "tags": [],
+      "place": "Central Oregon"
+    },
+    {
+      "id": "2026-10-12-grass-inspection",
+      "date": "2026-10-12",
+      "dateSource": "exif",
+      "src": "photos/2026-10-12-grass-inspection.jpg",
+      "avif": "photos/2026-10-12-grass-inspection.avif",
+      "thumb": "photos/2026-10-12-grass-inspection.thumb.jpg",
+      "thumbAvif": "photos/2026-10-12-grass-inspection.thumb.avif",
+      "width": 1056,
+      "height": 1264,
+      "caption": "Frank goes nose-first into the autumn grass.",
+      "tags": [],
+      "place": "Central Oregon"
+    },
+    {
+      "id": "2026-11-19-truckee-hearth",
+      "date": "2026-11-19",
+      "dateSource": "exif",
+      "src": "photos/2026-11-19-truckee-hearth.jpg",
+      "avif": "photos/2026-11-19-truckee-hearth.avif",
+      "thumb": "photos/2026-11-19-truckee-hearth.thumb.jpg",
+      "thumbAvif": "photos/2026-11-19-truckee-hearth.thumb.avif",
+      "width": 1104,
+      "height": 1360,
+      "caption": "Frank curls up on a rug in the glow of the stove.",
+      "tags": [],
+      "place": "Truckee, California"
+    },
+    {
+      "id": "2026-11-19-truckee-snow",
+      "date": "2026-11-19",
+      "dateSource": "exif",
+      "src": "photos/2026-11-19-truckee-snow.jpg",
+      "avif": "photos/2026-11-19-truckee-snow.avif",
+      "thumb": "photos/2026-11-19-truckee-snow.thumb.jpg",
+      "thumbAvif": "photos/2026-11-19-truckee-snow.thumb.avif",
+      "width": 1164,
+      "height": 1504,
+      "caption": "Frank sits in deep snow beside a low branch.",
+      "tags": [],
+      "place": "Truckee, California"
+    },
+    {
+      "id": "2026-11-21-truckee-portrait",
+      "date": "2026-11-21",
+      "dateSource": "exif",
+      "src": "photos/2026-11-21-truckee-portrait.jpg",
+      "avif": "photos/2026-11-21-truckee-portrait.avif",
+      "thumb": "photos/2026-11-21-truckee-portrait.thumb.jpg",
+      "thumbAvif": "photos/2026-11-21-truckee-portrait.thumb.avif",
+      "width": 1140,
+      "height": 1264,
+      "caption": "Frank turns one ear toward the camera, his white nose stripe in view.",
+      "tags": [
+        "monthly"
+      ],
+      "place": "Truckee, California"
+    },
+    {
+      "id": "2026-11-23-apple-valley-nap",
+      "date": "2026-11-23",
+      "dateSource": "exif",
+      "src": "photos/2026-11-23-apple-valley-nap.jpg",
+      "avif": "photos/2026-11-23-apple-valley-nap.avif",
+      "thumb": "photos/2026-11-23-apple-valley-nap.thumb.jpg",
+      "thumbAvif": "photos/2026-11-23-apple-valley-nap.thumb.avif",
+      "width": 1092,
+      "height": 1184,
+      "caption": "Frank dozes in the passenger seat beside a plush hot dog.",
+      "tags": [],
+      "place": "Apple Valley, California"
+    },
+    {
+      "id": "2026-11-24-joshua-tree-gold",
+      "date": "2026-11-24",
+      "dateSource": "exif",
+      "src": "photos/2026-11-24-joshua-tree-gold.jpg",
+      "avif": "photos/2026-11-24-joshua-tree-gold.avif",
+      "thumb": "photos/2026-11-24-joshua-tree-gold.thumb.jpg",
+      "thumbAvif": "photos/2026-11-24-joshua-tree-gold.thumb.avif",
+      "width": 1116,
+      "height": 1328,
+      "caption": "Warm desert light turns Frank’s rust-colored coat deep orange.",
+      "tags": [],
+      "place": "Joshua Tree, California"
     }
   ]
 }

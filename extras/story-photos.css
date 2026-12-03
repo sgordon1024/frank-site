@@ -1,0 +1,3 @@
+.sb-prose .sb-photo{margin:1.75rem 0 1.45rem;padding:.65rem .65rem .85rem;background:var(--paper,#fffcf4);border:1px solid rgba(72,50,32,.2);border-radius:.45rem;box-shadow:0 13px 30px rgba(54,32,18,.12)}
+.sb-photo img{display:block;width:100%;height:auto;max-height:min(62vh,31rem);object-fit:contain;background:rgba(72,50,32,.05);border-radius:.19rem}
+.sb-photo figcaption{margin:.65rem .12rem 0;font-family:'IBM Plex Mono',monospace;font-size:.75rem;line-height:1.5;color:var(--ink-soft,#4f4236)}

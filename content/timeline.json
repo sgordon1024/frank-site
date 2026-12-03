@@ -81,6 +81,24 @@
     "status": "done"
   },
   {
+    "id": "central-oregon-co-pilot",
+    "date": "2026-09-20",
+    "type": "trip",
+    "title": "The co-pilot settles in",
+    "notes": "Two photos from the same day: a van-bed nap near Sunriver and a blue-bed snooze on the Newberry side of Central Oregon.",
+    "status": "done",
+    "location": "Sunriver and Newberry area, Oregon"
+  },
+  {
+    "id": "redmond-road-stop",
+    "date": "2026-09-21",
+    "type": "trip",
+    "title": "A passenger-seat pause",
+    "notes": "An orange knit blanket makes a convincing headrest.",
+    "status": "done",
+    "location": "Redmond, Oregon"
+  },
+  {
     "id": "amy-handoff",
     "date": "2026-09-22",
     "type": "trip",
@@ -88,6 +106,15 @@
     "notes": "Care handoff. The care guide PDF and the signed authorization letter travel with him.",
     "status": "scheduled",
     "approximate": true
+  },
+  {
+    "id": "oak-grove-toys",
+    "date": "2026-09-22",
+    "type": "trip",
+    "title": "Toy patrol",
+    "notes": "Frank takes his toys and his naps equally seriously.",
+    "status": "done",
+    "location": "Oak Grove, Oregon"
   },
   {
     "id": "dhp-lepto-2026-10-05",
@@ -107,6 +134,33 @@
     "short": "Rabies + 5 in 1 Leptospirosis",
     "notes": "November 1 PetVet visit completed with Dr. Laura Humason. Clinical weight 10.0 lb. Rabies – Nobivac Rabies CA (Merck), lot 894551, administered; certificate lists a one-year duration and next vaccination November 1, 2027. Medical record lists 5 in 1 Leptospirosis, one-year duration, next due November 1, 2027; service record identifies NOBIVAC Canine 1-DAPPv+L4. Dose numbers are not specified. These records do not state that the whole puppy series is complete or that exposure restrictions end.",
     "status": "done"
+  },
+  {
+    "id": "truckee-snow-day",
+    "date": "2026-11-19",
+    "type": "trip",
+    "title": "The snow gets a thorough inspection",
+    "notes": "A warm rug in the morning, snow up to his belly by midday.",
+    "status": "done",
+    "location": "Truckee, California"
+  },
+  {
+    "id": "apple-valley-pit-stop",
+    "date": "2026-11-23",
+    "type": "trip",
+    "title": "Pit stop with a plush hot dog",
+    "notes": "The road trip continues south. Frank holds down the passenger seat.",
+    "status": "done",
+    "location": "Apple Valley, California"
+  },
+  {
+    "id": "joshua-tree-golden-hour",
+    "date": "2026-11-24",
+    "type": "trip",
+    "title": "Golden hour in the desert",
+    "notes": "Frank watches the desert from the van window as his coat catches the evening light.",
+    "status": "done",
+    "location": "Joshua Tree, California"
   },
   {
     "id": "neuter",
