@@ -133,7 +133,35 @@
     "title": "PetVet: rabies + 5 in 1 Leptospirosis",
     "short": "Rabies + 5 in 1 Leptospirosis",
     "notes": "November 1 PetVet visit completed with Dr. Laura Humason. Clinical weight 10.0 lb. Rabies – Nobivac Rabies CA (Merck), lot 894551, administered; certificate lists a one-year duration and next vaccination November 1, 2027. Medical record lists 5 in 1 Leptospirosis, one-year duration, next due November 1, 2027; service record identifies NOBIVAC Canine 1-DAPPv+L4. Dose numbers are not specified. These records do not state that the whole puppy series is complete or that exposure restrictions end.",
-    "status": "done"
+    "status": "done",
+    "location": "Redding, California"
+  },
+  {
+    "id": "shingletown-outing",
+    "date": "2026-11-04",
+    "type": "trip",
+    "title": "A little exploring",
+    "notes": "Frank gets a close-up view of the changing leaves and dry grass.",
+    "status": "done",
+    "location": "Shingletown, California"
+  },
+  {
+    "id": "susanville-outing",
+    "date": "2026-11-07",
+    "type": "trip",
+    "title": "Puppy-height exploring",
+    "notes": "Frank takes a look around at a stop on the northern California leg.",
+    "status": "done",
+    "location": "Susanville, California"
+  },
+  {
+    "id": "reno-road-leg",
+    "date": "2026-11-08",
+    "type": "trip",
+    "title": "The road swings through Nevada",
+    "notes": "A Reno-area stop between northern California and the Sierra.",
+    "status": "done",
+    "location": "Reno area, Nevada"
   },
   {
     "id": "truckee-snow-day",
@@ -143,6 +171,33 @@
     "notes": "A warm rug in the morning, snow up to his belly by midday.",
     "status": "done",
     "location": "Truckee, California"
+  },
+  {
+    "id": "fresno-road-nap",
+    "date": "2026-11-22",
+    "type": "trip",
+    "title": "The hot dog rides shotgun",
+    "notes": "Frank and his plush hot dog share the passenger-seat bed.",
+    "status": "done",
+    "location": "Fresno, California"
+  },
+  {
+    "id": "kingsburg-road-nap",
+    "date": "2026-11-22",
+    "type": "trip",
+    "title": "Still on nap duty",
+    "notes": "Down the road from Fresno, the co-pilot is still firmly on nap duty.",
+    "status": "done",
+    "location": "Kingsburg, California"
+  },
+  {
+    "id": "tehachapi-van-nap",
+    "date": "2026-11-22",
+    "type": "trip",
+    "title": "Blanket weather",
+    "notes": "An evening stop calls for curling up in the blankets.",
+    "status": "done",
+    "location": "Tehachapi, California"
   },
   {
     "id": "apple-valley-pit-stop",
@@ -161,6 +216,15 @@
     "notes": "Frank watches the desert from the van window as his coat catches the evening light.",
     "status": "done",
     "location": "Joshua Tree, California"
+  },
+  {
+    "id": "coachella-valley-outing",
+    "date": "2026-12-01",
+    "type": "trip",
+    "title": "A desert walk",
+    "notes": "Frank takes in a new stretch of desert on foot.",
+    "status": "done",
+    "location": "Coachella Valley, California"
   },
   {
     "id": "neuter",
