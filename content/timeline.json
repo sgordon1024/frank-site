@@ -212,10 +212,11 @@
     "id": "joshua-tree-golden-hour",
     "date": "2026-11-24",
     "type": "trip",
-    "title": "Golden hour in the desert",
-    "notes": "Frank watches the desert from the van window as his coat catches the evening light.",
+    "title": "Vansgiving: A family reunion",
+    "notes": "During the Vansgiving gathering in Joshua Tree in late November, Frank reunited and played with his mom Ducky, his brother Bumper, and his sisters Bunny and Roxie. Bumper is his biggest rival. The November 24 photo catches Frank in golden desert light.",
     "status": "done",
-    "location": "Joshua Tree, California"
+    "location": "Joshua Tree, California",
+    "short": "Vansgiving with Mom and the siblings"
   },
   {
     "id": "coachella-valley-outing",

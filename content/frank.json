@@ -16,7 +16,22 @@
   "origin": "Born to Ducky, who travels with a nomad named Arlo. Came home to Steve from Arlo's camp.",
   "family": {
     "mother": "Ducky",
-    "via": "Arlo"
+    "via": "Arlo",
+    "siblings": [
+      {
+        "name": "Bumper",
+        "relationship": "brother",
+        "note": "Biggest rival"
+      },
+      {
+        "name": "Bunny",
+        "relationship": "sister"
+      },
+      {
+        "name": "Roxie",
+        "relationship": "sister"
+      }
+    ]
   },
   "home": "A van, somewhere in the American West",
   "weights": [
@@ -39,5 +54,30 @@
       "lbs": 10.0,
       "source": "PetVet clinical record."
     }
-  ]
+  ],
+  "vansgiving": {
+    "title": "Vansgiving: The reunion",
+    "when": "November 2026",
+    "location": "Joshua Tree, California",
+    "summary": "Thanksgiving in the desert brought Frank back together with his mom, Ducky, his brother Bumper, and his two sisters, Bunny and Roxie. He got to play with the family again.",
+    "family": [
+      {
+        "name": "Ducky",
+        "role": "Mom"
+      },
+      {
+        "name": "Bumper",
+        "role": "Brother · archrival"
+      },
+      {
+        "name": "Bunny",
+        "role": "Sister"
+      },
+      {
+        "name": "Roxie",
+        "role": "Sister"
+      }
+    ],
+    "rivalry": "Frank vs. Bumper: the sibling rivalry lives on."
+  }
 }

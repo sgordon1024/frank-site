@@ -1,0 +1,15 @@
+.vansgiving-feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(1rem,3vw,2rem);padding:clamp(1.2rem,4vw,2rem);margin:1.6rem 0 2rem;align-items:center}
+.vansgiving-kicker{color:var(--clay-deep);font-size:.74rem;letter-spacing:.04em;margin:0 0 .5rem}
+.vansgiving-feature h2{font-size:clamp(2rem,5vw,3rem);line-height:1.03;margin:0 0 .7rem}
+.vansgiving-intro{margin:.5rem 0 1rem;line-height:1.55}
+.vansgiving-family{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;padding:0;margin:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vansgiving-family li{padding:.65rem 0;min-width:0}
+.vansgiving-family strong,.vansgiving-family span{display:block}
+.vansgiving-family strong{font-size:1.12rem;font-weight:650}
+.vansgiving-family span{font-family:var(--font-mono);font-size:.75rem;color:var(--ink-soft)}
+.vansgiving-rival{font-style:italic;color:var(--clay-deep);line-height:1.5;margin:.7rem 0}
+.vansgiving-link{display:inline-block;padding:.5rem 0;text-underline-offset:.2rem}
+.vansgiving-photo{margin:.25rem 0;transform:rotate(2deg);background:var(--card);padding:.55rem .55rem .7rem;border:1px solid var(--line);box-shadow:0 4px 9px #50361814}
+.vansgiving-photo img{display:block;width:100%;height:auto;aspect-ratio:1116/1328;object-fit:cover}
+.vansgiving-photo figcaption{color:var(--ink-soft);font-size:.67rem;margin:.6rem .2rem 0}
+@media(max-width:680px){.vansgiving-feature{grid-template-columns:1fr}.vansgiving-photo{max-width:270px;width:100%;justify-self:center;margin:.4rem 0 .8rem}}

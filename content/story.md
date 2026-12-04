@@ -46,9 +46,11 @@ In Truckee, Frank spent one November morning curled up by the stove. By midday t
 
 <figure class="sb-photo"><img src="photos/2026-11-19-truckee-snow.jpg" alt="Frank sitting in deep snow beside a low evergreen branch" width="1164" height="1504" loading="lazy" decoding="async"><figcaption>Truckee, California · November 2026</figcaption></figure>
 
-## Chapter Seven: Golden Hour
+## Chapter Seven: Vansgiving
 
 In Apple Valley, Frank took a road nap with a plush hot dog. The next day in Joshua Tree, he looked out from the van as the late light turned his coat the color of a campfire. It was the same job he had in Oregon, just a different view out the window.
+
+But golden hour was only part of the trip. This was Vansgiving, and Frank had family to see. There was Ducky, his mother, and there were his sisters Bunny and Roxie. There was also Bumper, his brother and most formidable rival. Frank got to play with all four. In the great contest of Frank versus Bumper, the rivalry is alive and well.
 
 The van is still the house. Frank is still the dog. The territory, as far as he is concerned, keeps getting bigger.
 
