@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T20:14:55Z",
+  "generated": "2026-12-05T01:59:45Z",
   "photos": [
     {
       "id": "2026-08-28-img-4534",
@@ -521,6 +521,20 @@
       "caption": "Warm desert light turns Frank’s rust-colored coat deep orange.",
       "tags": [],
       "place": "Joshua Tree, California"
+    },
+    {
+      "id": "2026-12-04-bandana-portrait",
+      "date": "2026-12-04",
+      "dateSource": "shared",
+      "src": "photos/2026-12-04-bandana-portrait.jpg",
+      "avif": "photos/2026-12-04-bandana-portrait.avif",
+      "thumb": "photos/2026-12-04-bandana-portrait.thumb.jpg",
+      "thumbAvif": "photos/2026-12-04-bandana-portrait.thumb.avif",
+      "width": 1152,
+      "height": 1536,
+      "caption": "Frank looks straight at the camera, ears perked and red bandana tucked under his chin.",
+      "tags": []
     }
-  ]
+  ],
+  "homePortrait": "2026-12-04-bandana-portrait"
 }
