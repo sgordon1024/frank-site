@@ -56,4 +56,14 @@ The van is still the house. Frank is still the dog. The territory, as far as he 
 
 <figure class="sb-photo"><img src="photos/2026-11-24-joshua-tree-gold.jpg" alt="Close-up of Frank in warm evening light with the desert visible through the window" width="1116" height="1328" loading="lazy" decoding="async"><figcaption>Joshua Tree, California · November 2026</figcaption></figure>
 
+## Chapter Eight: A Winter in the Desert
+
+December brought Frank a patch of green grass in the Palm Springs area, a tennis ball, and several very important pauses in the sun. The little explorer traded the grass for dusty paths in the desert foothills, with his ears on high alert and the van never far away.
+
+Later, beside the Salton Sea, the road became a little quieter. Frank took dusty walks, napped under the evening lights and kept watch from the van window. By New Year's Eve he was curled up at home again.
+
+<figure class="sb-photo"><img src="photos/2026-12-14-desert-explorer.jpg" alt="Frank on a leash in a sunny rocky desert landscape" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Southern California desert foothills · December 2026</figcaption></figure>
+
+<figure class="sb-photo"><img src="photos/2026-12-30-window-copilot.jpg" alt="Frank sitting in the open van window wearing his bandana" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Salton Sea area · December 2026</figcaption></figure>
+
 *To be continued, as he is.*

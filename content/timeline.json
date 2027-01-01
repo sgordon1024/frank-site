@@ -219,6 +219,14 @@
     "short": "Vansgiving with Mom and the siblings"
   },
   {
+    "id": "sunriver-certificate-2026-11-25",
+    "date": "2026-11-25",
+    "type": "vet",
+    "title": "Vaccine records reconciled",
+    "notes": "Sunriver Veterinary Clinic reconciled the November 1 PetVet certificate. Their November 25 certificate lists oral Bordetella and exam due September 12, 2027; DHP (distemper/parvo) and leptospirosis due November 1, 2027. This was a records update, not a new vaccine dose.",
+    "status": "done"
+  },
+  {
     "id": "coachella-valley-outing",
     "date": "2026-12-01",
     "type": "trip",
@@ -226,6 +234,67 @@
     "notes": "Frank takes in a new stretch of desert on foot.",
     "status": "done",
     "location": "Coachella Valley, California"
+  },
+  {
+    "id": "palm-springs-camp-2026-12-05",
+    "date": "2026-12-05",
+    "type": "trip",
+    "title": "Desert home for a little while",
+    "notes": "A December camping stay in the Palm Springs area meant quiet van naps, window watching and time to play.",
+    "status": "done",
+    "location": "Palm Springs area, California"
+  },
+  {
+    "id": "desert-play-2026-12-10",
+    "date": "2026-12-10",
+    "type": "trip",
+    "title": "Playtime, fully committed",
+    "notes": "Frank makes the most of a patch of green and a chance to tumble with a new friend.",
+    "status": "done",
+    "location": "Palm Springs area, California"
+  },
+  {
+    "id": "tennis-ball-break-2026-12-12",
+    "date": "2026-12-12",
+    "type": "misc",
+    "title": "The tennis ball break",
+    "notes": "A spell of sunshine, a bright green ball and one very relaxed puppy.",
+    "status": "done"
+  },
+  {
+    "id": "desert-foothills-2026-12-14",
+    "date": "2026-12-14",
+    "type": "trip",
+    "title": "A desert walk with mountain views",
+    "notes": "December photographs show Frank exploring a rocky desert landscape, then taking a sunny rest.",
+    "status": "done",
+    "location": "Southern California desert foothills"
+  },
+  {
+    "id": "salton-sea-camp-2026-12-16",
+    "date": "2026-12-16",
+    "type": "trip",
+    "title": "Camp life beside the Salton Sea",
+    "notes": "A late-December stop in the Bombay Beach area: dusty walks, quiet van evenings and the vast desert outside.",
+    "status": "done",
+    "location": "Bombay Beach / Salton Sea, California"
+  },
+  {
+    "id": "frank-copilot-2026-12-30",
+    "date": "2026-12-30",
+    "type": "trip",
+    "title": "The little co-pilot",
+    "notes": "Frank poses at the van window near the end of the December desert stay.",
+    "status": "done",
+    "location": "Bombay Beach / Salton Sea, California"
+  },
+  {
+    "id": "new-year-eve-2026-12-31",
+    "date": "2026-12-31",
+    "type": "misc",
+    "title": "New Year’s Eve at home",
+    "notes": "Closing out his first calendar year in the van, perfectly curled up.",
+    "status": "done"
   },
   {
     "id": "neuter",
@@ -240,16 +309,16 @@
     "id": "vello-due-bordetella-exam-2027-09-12",
     "date": "2027-09-12",
     "type": "vet",
-    "title": "Vello due dates: Bordetella and Exam",
-    "notes": "Vello, reviewed October 7, 2026, lists Bordetella Oral 1 year and Exam as up to date, both next due September 12, 2027. These are service due dates, not booked appointments or administered doses.",
+    "title": "Sunriver due dates: Bordetella and exam",
+    "notes": "Sunriver’s November 25, 2026 certificate lists oral Bordetella and exam due September 12, 2027. These are recorded due dates, not booked appointments.",
     "status": "due"
   },
   {
     "id": "petvet-due-2027-11-01",
     "date": "2027-11-01",
     "type": "vet",
-    "title": "PetVet due dates: rabies + 5 in 1 Leptospirosis",
-    "notes": "November 1, 2026 PetVet records list the next rabies vaccination and 5 in 1 Leptospirosis as due November 1, 2027, each with a one-year duration. Due dates, not booked appointments.",
+    "title": "Due dates: rabies, DHP and leptospirosis",
+    "notes": "PetVet’s November 1, 2026 record lists rabies and 5 in 1 Leptospirosis due November 1, 2027. Sunriver’s November 25 certificate independently lists DHP (distemper/parvo) and Lepto due that same day. These are recorded due dates, not booked appointments.",
     "status": "due"
   }
 ]

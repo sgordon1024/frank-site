@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:59:45Z",
+  "generated": "2027-01-01T19:38:01Z",
   "photos": [
     {
       "id": "2026-08-28-img-4534",
@@ -534,7 +534,213 @@
       "height": 1536,
       "caption": "Frank looks straight at the camera, ears perked and red bandana tucked under his chin.",
       "tags": []
+    },
+    {
+      "id": "2026-12-05-puppy-donut",
+      "date": "2026-12-05",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-05-puppy-donut.jpg",
+      "avif": "photos/2026-12-05-puppy-donut.avif",
+      "thumb": "photos/2026-12-05-puppy-donut.thumb.jpg",
+      "thumbAvif": "photos/2026-12-05-puppy-donut.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "A perfect puppy doughnut. The desert adventure can wait.",
+      "tags": [
+        "nap",
+        "vanlife"
+      ],
+      "place": "Palm Springs area, California",
+      "lat": 33.83,
+      "lon": -116.55
+    },
+    {
+      "id": "2026-12-06-window-watch",
+      "date": "2026-12-06",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-06-window-watch.jpg",
+      "avif": "photos/2026-12-06-window-watch.avif",
+      "thumb": "photos/2026-12-06-window-watch.thumb.jpg",
+      "thumbAvif": "photos/2026-12-06-window-watch.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "Window watch, with one ear on duty.",
+      "tags": [
+        "portrait",
+        "vanlife"
+      ],
+      "place": "Palm Springs area, California",
+      "lat": 33.83,
+      "lon": -116.55
+    },
+    {
+      "id": "2026-12-10-playtime",
+      "date": "2026-12-10",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-10-playtime.jpg",
+      "avif": "photos/2026-12-10-playtime.avif",
+      "thumb": "photos/2026-12-10-playtime.thumb.jpg",
+      "thumbAvif": "photos/2026-12-10-playtime.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "A little dog with very big playtime energy.",
+      "tags": [
+        "play",
+        "friends"
+      ],
+      "place": "Palm Springs area, California",
+      "lat": 33.83,
+      "lon": -116.55
+    },
+    {
+      "id": "2026-12-12-tennis-break",
+      "date": "2026-12-12",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-12-tennis-break.jpg",
+      "avif": "photos/2026-12-12-tennis-break.avif",
+      "thumb": "photos/2026-12-12-tennis-break.thumb.jpg",
+      "thumbAvif": "photos/2026-12-12-tennis-break.thumb.avif",
+      "width": 1600,
+      "height": 1200,
+      "caption": "The tennis ball can wait a moment.",
+      "tags": [
+        "play",
+        "outdoors"
+      ],
+      "place": "Palm Springs area, California",
+      "lat": 33.83,
+      "lon": -116.55
+    },
+    {
+      "id": "2026-12-13-blanket-fort",
+      "date": "2026-12-13",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-13-blanket-fort.jpg",
+      "avif": "photos/2026-12-13-blanket-fort.avif",
+      "thumb": "photos/2026-12-13-blanket-fort.thumb.jpg",
+      "thumbAvif": "photos/2026-12-13-blanket-fort.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "A blanket fort, orange on orange.",
+      "tags": [
+        "nap",
+        "vanlife"
+      ]
+    },
+    {
+      "id": "2026-12-14-desert-explorer",
+      "date": "2026-12-14",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-14-desert-explorer.jpg",
+      "avif": "photos/2026-12-14-desert-explorer.avif",
+      "thumb": "photos/2026-12-14-desert-explorer.thumb.jpg",
+      "thumbAvif": "photos/2026-12-14-desert-explorer.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "Frank takes the lead on a sunny desert walk.",
+      "tags": [
+        "outdoors",
+        "desert"
+      ],
+      "place": "Southern California desert foothills",
+      "lat": 34.0,
+      "lon": -116.7
+    },
+    {
+      "id": "2026-12-14-desert-sunbeam",
+      "date": "2026-12-14",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-14-desert-sunbeam.jpg",
+      "avif": "photos/2026-12-14-desert-sunbeam.avif",
+      "thumb": "photos/2026-12-14-desert-sunbeam.thumb.jpg",
+      "thumbAvif": "photos/2026-12-14-desert-sunbeam.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "A very serious sunbeam inspector.",
+      "tags": [
+        "outdoors",
+        "desert"
+      ],
+      "place": "Southern California desert foothills",
+      "lat": 34.0,
+      "lon": -116.7
+    },
+    {
+      "id": "2026-12-16-salton-sea-walk",
+      "date": "2026-12-16",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-16-salton-sea-walk.jpg",
+      "avif": "photos/2026-12-16-salton-sea-walk.avif",
+      "thumb": "photos/2026-12-16-salton-sea-walk.thumb.jpg",
+      "thumbAvif": "photos/2026-12-16-salton-sea-walk.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "Little paws on the dusty shores of the Salton Sea.",
+      "tags": [
+        "outdoors",
+        "desert"
+      ],
+      "place": "Bombay Beach / Salton Sea, California",
+      "lat": 33.3,
+      "lon": -115.7
+    },
+    {
+      "id": "2026-12-17-blue-light-nap",
+      "date": "2026-12-17",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-17-blue-light-nap.jpg",
+      "avif": "photos/2026-12-17-blue-light-nap.avif",
+      "thumb": "photos/2026-12-17-blue-light-nap.thumb.jpg",
+      "thumbAvif": "photos/2026-12-17-blue-light-nap.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "Evening lights and a well-earned van nap.",
+      "tags": [
+        "nap",
+        "vanlife"
+      ],
+      "place": "Bombay Beach / Salton Sea, California",
+      "lat": 33.3,
+      "lon": -115.7
+    },
+    {
+      "id": "2026-12-30-window-copilot",
+      "date": "2026-12-30",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-30-window-copilot.jpg",
+      "avif": "photos/2026-12-30-window-copilot.avif",
+      "thumb": "photos/2026-12-30-window-copilot.thumb.jpg",
+      "thumbAvif": "photos/2026-12-30-window-copilot.thumb.avif",
+      "width": 1200,
+      "height": 1600,
+      "caption": "Captain Frank, reporting for window duty.",
+      "tags": [
+        "portrait",
+        "vanlife"
+      ],
+      "place": "Bombay Beach / Salton Sea, California",
+      "lat": 33.3,
+      "lon": -115.7
+    },
+    {
+      "id": "2026-12-31-new-years-eve",
+      "date": "2026-12-31",
+      "dateSource": "iCloud Photos capture date",
+      "src": "photos/2026-12-31-new-years-eve.jpg",
+      "avif": "photos/2026-12-31-new-years-eve.avif",
+      "thumb": "photos/2026-12-31-new-years-eve.thumb.jpg",
+      "thumbAvif": "photos/2026-12-31-new-years-eve.thumb.avif",
+      "width": 1600,
+      "height": 1200,
+      "caption": "New Year's Eve, curled up in his traveling home.",
+      "tags": [
+        "nap",
+        "vanlife"
+      ],
+      "place": "Bombay Beach / Salton Sea, California",
+      "lat": 33.3,
+      "lon": -115.7
     }
   ],
-  "homePortrait": "2026-12-04-bandana-portrait"
+  "homePortrait": "2026-12-30-window-copilot"
 }
